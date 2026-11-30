@@ -5,8 +5,8 @@
  *      Author: Zack
  */
 
-#ifndef RUAHEADDER_H_
-#define RUAHEADDER_H_
+#ifndef HEADDER_H_
+#define HEADDER_H_
 
 #define DELAY 300000
 #define DELAYF 150000
@@ -123,4 +123,4 @@ typedef struct {
 	uint32_t PUPD15				: 2;
 
 }GPIOx_PUPD_t;
-#endif /* RUAHEADDER_H_ */
+#endif /* HEADDER_H_ */
