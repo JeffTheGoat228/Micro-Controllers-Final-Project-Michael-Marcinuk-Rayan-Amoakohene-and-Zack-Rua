@@ -60,7 +60,296 @@ static void MX_SPI1_Init(void);
 void MX_USB_HOST_Process(void);
 
 /* USER CODE BEGIN PFP */
+void displaynum(char num,char display){
+	if(display == 1){
+	switch(num){
+	case 0:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_SET);
+		break;
+	case 1:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_SET);
+		break;
+	case 2:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_RESET);
+		break;
+	case 3:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_RESET);
+		break;
+	case 4:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_RESET);
+		break;
+	case 5:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_RESET);
+		break;
+	case 6:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_RESET);
+		break;
+	case 7:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_SET);
+		break;
+	case 8:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_RESET);
+		break;
+	case 9:
+		HAL_GPIO_WritePin(ledA1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE1,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF1,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG1,GPIO_PIN_RESET);
+		break;
+	}
+	}
+	else if(display == 2){
+	switch(num){
+	case 0:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_SET);
+		break;
+	case 1:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_SET);
+		break;
+	case 2:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_RESET);
+		break;
+	case 3:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_RESET);
+		break;
+	case 4:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_RESET);
+		break;
+	case 5:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_RESET);
+		break;
+	case 6:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_RESET);
+		break;
+	case 7:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_SET);
+		break;
+	case 8:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_RESET);
+		break;
+	case 9:
+		HAL_GPIO_WritePin(ledA2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledB2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledC2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledD2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledE2,GPIO_PIN_SET);
+		HAL_GPIO_WritePin(ledF2,GPIO_PIN_RESET);
+		HAL_GPIO_WritePin(ledG2,GPIO_PIN_RESET);
+		break;
+}
+	}
+	}
 
+void twoDigitDisplay(char num){
+	if(num<10){
+		displaynum(0,1);
+		displaynum(num,2);
+	}
+	else if((num % 90)<10){
+		displaynum(9,1);
+		displaynum((num % 90),2);
+	}
+	else if((num % 80)<10){
+		displaynum(8,1);
+		displaynum((num%80),2);
+	}
+	else if((num % 70)<10){
+		displaynum(7,1);
+		displaynum((num%70),2);
+	}
+	else if((num % 60)<10){
+		displaynum(6,1);
+		displaynum((num%60),2);
+	}
+	else if((num % 50)<10){
+		displaynum(5,1);
+		displaynum((num%50),2);
+	}
+	else if((num % 40)<10){
+		displaynum(4,1);
+		displaynum((num%40),2);
+	}
+	else if((num % 30)<10){
+		displaynum(3,1);
+		displaynum((num%30),2);
+	}
+	else if((num % 20)<10){
+		displaynum(2,1);
+		displaynum((num%20),2);
+	}
+	else if((num % 10)<10){
+		displaynum(1,1);
+		displaynum((num%10),2);
+	}
+
+
+}
+//input the desired decimal number without the decimal point into the function
+void dpDisplay(char num){
+
+
+	if(num<10){
+		displaynum(0,1);
+		displaynum(num,2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 90)<10){
+		displaynum(9,1);
+		displaynum((num % 90),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 80)<10){
+		displaynum(8,1);
+		displaynum((num%80),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 70)<10){
+		displaynum(7,1);
+		displaynum((num%70),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 60)<10){
+		displaynum(6,1);
+		displaynum((num%60),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 50)<10){
+		displaynum(5,1);
+		displaynum((num%50),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 40)<10){
+		displaynum(4,1);
+		displaynum((num%40),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 30)<10){
+		displaynum(3,1);
+		displaynum((num%30),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 20)<10){
+		displaynum(2,1);
+		displaynum((num%20),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+	else if((num % 10)<10){
+		displaynum(1,1);
+		displaynum((num%10),2);
+		HAL_GPIO_WritePin(ledDP,GPIO_PIN_RESET);
+	}
+}
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
