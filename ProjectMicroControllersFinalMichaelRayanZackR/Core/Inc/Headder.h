@@ -26,6 +26,23 @@
 #define MODE_OFFSET 0x00
 #define GPIO_PUPD_OFFSET 0x0C
 #define PUPD_OFFSET 			0x0C
+//Defining SevenSeg LEDs for each display, can be edited as needed to fit what pins are being used
+#define ledA1  GPIOE,GPIO_PIN_8
+#define ledB1  GPIOE,GPIO_PIN_9
+#define ledC1  GPIOE,GPIO_PIN_10
+#define ledD1  GPIOE,GPIO_PIN_11
+#define ledE1  GPIOE,GPIO_PIN_12
+#define ledF1  GPIOE,GPIO_PIN_13
+#define ledG1  GPIOE,GPIO_PIN_14
+#define ledDP  GPIOB,GPIO_PIN_0
+
+#define ledA2  GPIOD,GPIO_PIN_8
+#define ledB2  GPIOD,GPIO_PIN_9
+#define ledC2  GPIOD,GPIO_PIN_10
+#define ledD2  GPIOD,GPIO_PIN_11
+#define ledE2  GPIOB,GPIO_PIN_13
+#define ledF2  GPIOB,GPIO_PIN_14
+#define ledG2  GPIOB,GPIO_PIN_15
 
 typedef struct {
 	uint32_t  GPIOA_EN			: 1;
